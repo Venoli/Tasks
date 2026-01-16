@@ -1,0 +1,30 @@
+<app-page-wrapper [title]="pageTitle()">
+  <form [formGroup]="taskForm" (ngSubmit)="save()" class="task-form">
+    <div class="form-group">
+      <label for="title">Title</label>
+      <input id="title" type="text" formControlName="title" class="white-card" />
+      <div *ngIf="taskForm.get('title')?.invalid && taskForm.get('title')?.touched" class="text-danger">
+        Title is required
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="description">Description</label>
+      <textarea id="description" formControlName="description" class="white-card"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="status">Status</label>
+      <select id="status" formControlName="status" class="white-card">
+        <option [value]="TaskStatus.Pending">Pending</option>
+        <option [value]="TaskStatus.InProgress">In progress</option>
+        <option [value]="TaskStatus.Done">Done</option>
+      </select>
+    </div>
+
+    <div class="form-buttons">
+      <button type="button" class="white-card" (click)="cancel()">Cancel</button>
+      <button type="submit" class="btn-save" [disabled]="taskForm.invalid">Save</button>
+    </div>
+  </form>
+</app-page-wrapper>

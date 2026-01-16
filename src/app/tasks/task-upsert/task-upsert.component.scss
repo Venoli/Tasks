@@ -1,0 +1,31 @@
+@import './../../../styles/_variables';
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; 
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+
+    .text-danger {
+      font-size: 12px;
+      color: red;
+      margin-top: 2px;
+    }
+  }
+
+  .form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px; 
+
+    .btn-save {
+      background-color: $button-blue;
+      color: white;
+      border-radius: 10px;
+      border: none;
+    }
+  }
+}

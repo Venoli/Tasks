@@ -1,0 +1,39 @@
+<app-page-wrapper title="Task List">
+    <span class="task-list-header">
+      <button class="white-card mr" (click)="addTask()">Add Task</button>
+      <span class="search-box-container">
+        <i class="bi bi-search search-icon"></i>
+        <input
+          #searchBox
+          type="text"
+          placeholder="Search"
+          [value]="data.searchQuery()"
+          (input)="onSearchChange(searchBox.value)"
+          class="white-card search"
+        />
+      </span>
+    </span>
+    <span class="sort mb  ">
+      <label for="sortBy" aria-label="sort by">Sort By: </label>
+      <select class="white-card" id="sortBy" [(ngModel)]="data.sortField" (ngModelChange)="onSortChange($event)">
+        <option value="title">Title</option>
+        <option value="id">ID</option>
+        <option value="createdDate">Date</option>
+      </select>
+    </span>
+    <span *ngFor="let task of pagedTasks()">
+      <app-task-card
+        [task]="task"
+        (detail)="goToDetail($event)">
+      </app-task-card>
+    </span>
+
+    <div *ngIf="filteredTasks().length === 0">
+      No tasks found.
+    </div>
+    <app-pagination
+      [pages]="pages()"
+      [currentPage]="data.currentPage()"
+      (pageChange)="data.currentPage.set($event)"
+    ></app-pagination>
+</app-page-wrapper>

@@ -1,0 +1,25 @@
+<app-page-wrapper title="Task Details">
+  <button class="back-button" (click)="goBack()">
+    <i class="bi bi-arrow-left"></i>
+    Back
+  </button>
+
+  <ng-container *ngIf="task(); else notFound">
+    <h2>{{ task()!.title }}</h2>
+    <app-status-tag [status]="task()!.status"></app-status-tag>
+    <p class="description">
+      {{ task()!.description }}
+    </p>
+    <p class="date">
+      Created On {{ task()!.createdAt | date: 'medium' }}
+    </p>
+    <div class="actions">
+      <button  class="white-card btn-edit" (click)="editTask()">Edit</button>
+      <button class="white-card btn-delete" (click)="deleteTask()">Delete</button>
+    </div>
+  </ng-container>
+
+  <ng-template #notFound>
+    <p>Task not found.</p>
+  </ng-template>
+</app-page-wrapper>

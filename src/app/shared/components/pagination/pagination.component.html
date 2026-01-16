@@ -1,0 +1,12 @@
+<div class="pagination-container" *ngIf="pages.length > 1">
+  <button class="arrow-btn" (click)="goPrev()" [disabled]="currentPage === 1">‹</button>
+  <button
+    class="white-card"
+    *ngFor="let page of pages"
+    [class.active]="isActive(page)"
+    (click)="goToPage(page)"
+  >
+    {{ page }}
+  </button>
+  <button class="arrow-btn" (click)="goNext()" [disabled]="currentPage === pages.length">›</button>
+</div>

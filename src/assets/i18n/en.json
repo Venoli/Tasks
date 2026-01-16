@@ -1,0 +1,20 @@
+{
+    "BUTTONS": {
+        "add": "Add Task",
+        "edit": "Edit",
+        "delete": "Delete",
+        "cancel": "Cancel"
+    },
+    "TASKS": {
+        "TASKS-LIST": {
+            "title": "Task List",
+            "search-placeholder": "Search"
+        },
+        "TASKS-DETAIL": {
+
+        },
+        "TASKS-UPSERT": {
+
+        }
+    }
+}

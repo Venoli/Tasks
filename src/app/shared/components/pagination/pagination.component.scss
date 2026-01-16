@@ -1,0 +1,28 @@
+@import './../../../../styles/_variables';
+
+.pagination-container {
+  display: flex;
+  justify-content: end;
+  margin: 1px 0;
+  gap: 5px;
+}
+
+.arrow-btn {
+    border: none;
+    background-color: $background-white;
+}
+
+button.active {
+  background-color: $button-blue;
+  color: white;
+  border: none;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.white-card {
+    padding: 8px 15px;
+}

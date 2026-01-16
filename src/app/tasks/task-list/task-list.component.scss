@@ -1,0 +1,37 @@
+.task-list-header {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    align-items: center;
+
+    .search-box-container {
+        flex: 1;
+        position: relative;
+
+        .search {
+            padding-left: 32px;
+            font-size: 14px;
+            width: calc(100% - 50px) ;
+        }
+        .search-icon {
+            position: absolute;
+            left: 10px; 
+            top: 50%;
+            transform: translateY(-50%);
+            color: #888;
+            font-size: 16px;
+            pointer-events: none;
+        }
+    }
+}
+
+.sort {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+    select {
+        padding-right: 14px;
+    }
+}
+

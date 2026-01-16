@@ -1,0 +1,25 @@
+@import './../../../styles/_variables';
+
+.back-button {
+    background-color: $background-white;
+    border: none;
+    font: 12px;
+}
+
+.date {
+    color: $font-gray;
+}
+
+.actions {
+    display: flex;
+    justify-content: end;
+
+    .btn-edit {
+        border-bottom-right-radius: 0px;
+        border-top-right-radius: 0px;
+    }
+    .btn-delete {
+        border-bottom-left-radius: 0px;
+        border-top-left-radius: 0px;
+    }
+}

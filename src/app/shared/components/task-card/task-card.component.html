@@ -1,0 +1,7 @@
+<div class="task-card white-card">
+    <h3>{{ task?.title }}</h3>
+    <span class="task-card-content">
+        <app-status-tag [status]="task?.status"></app-status-tag>
+        <button class="white-card" (click)="onDetailClick()">Details</button>
+    </span>
+</div>

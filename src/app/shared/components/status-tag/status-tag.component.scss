@@ -1,0 +1,21 @@
+@import './../../../../styles/_variables';
+
+.status-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.status-done {
+  background-color: $tag-green;
+}
+
+.status-in-progress {
+  background-color: $tag-yellow;
+}
+
+.status-pending {
+  background-color: $tag-gray;
+}
