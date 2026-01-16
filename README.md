@@ -1,8 +1,8 @@
 # Tasks
 
-<img width="663" height="867" alt="task_list" src="https://github.com/user-attachments/assets/3dba8191-f5db-464e-80b5-b4552b9ffbcc" />
-<img width="618" height="466" alt="task_detail" src="https://github.com/user-attachments/assets/b343d37e-8395-4f08-b893-96b755c506a7" />
-<img width="587" height="483" alt="image" src="https://github.com/user-attachments/assets/4f8461a1-12fe-47f8-9074-3fecf9c9170f" />
+<img width="200" alt="task_list" src="https://github.com/user-attachments/assets/3dba8191-f5db-464e-80b5-b4552b9ffbcc" />
+<img width="200"  alt="task_detail" src="https://github.com/user-attachments/assets/b343d37e-8395-4f08-b893-96b755c506a7" />
+<img width="200"  alt="image" src="https://github.com/user-attachments/assets/4f8461a1-12fe-47f8-9074-3fecf9c9170f" />
 
 
 ## Development server
